@@ -1,0 +1,24 @@
+DEVINE BACCARAT AI — ANDROID APK BUILD BUNDLE
+
+This ZIP contains the app source, Android Capacitor configuration, launcher logo, icon-generation script, and a GitHub Actions workflow.
+It is a build-ready source bundle, NOT a precompiled APK.
+
+EASIEST BUILD USING YOUR PHONE + GITHUB
+1. Keep a backup of your current GitHub repository first.
+2. Extract this ZIP on your phone.
+3. Upload the CONTENTS of this folder into the ROOT of your GitHub repository (not the outer DEVINE_BACCARAT_AI_ANDROID folder).
+4. Make sure the hidden path .github/workflows/android-apk.yml is included. If your file manager hides .github, create that folder and its subfolder manually and add android-apk.yml from this ZIP.
+5. Commit the files to the main branch.
+6. In GitHub, open Actions → Build DEVINE BACCARAT AI Android APK → Run workflow.
+7. When the run succeeds, open it and download the DEVINE-BACCARAT-AI-APK artifact ZIP.
+8. Extract that artifact ZIP on your phone. Install app-debug.apk. Android may ask you to allow installs from your browser/file manager.
+
+APP DETAILS
+- App ID: com.devine.baccarat
+- App name: DEVINE BACCARAT AI
+- Manual card entry; no camera feature.
+- Demo/virtual analysis only. No live casino connection or guaranteed predictions.
+- First launch asks you to create a local 4–8 digit PIN.
+
+IMPORTANT
+The GitHub workflow builds a DEBUG APK for testing. It is not a Play Store-signed release APK.
